@@ -1,0 +1,360 @@
+<!DOCTYPE html>
+<!-- Root element of the HTML document -->
+<html lang="en">
+<!-- Contains meta-information about the document -->
+<head>
+    <!-- Provides metadata about the HTML document -->
+    <meta charset="UTF-8">
+    <!-- Provides metadata about the HTML document -->
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <!-- Defines the title of the web page shown in the browser tab -->
+    <title>Destinations - Travel Ease</title>
+    <!-- Provides metadata about the HTML document -->
+    <meta name="description" content="Explore our curated collection of luxury global destinations. Filter by category, view ratings, and book your dream vacation.">
+    <!-- Bootstrap 5 CSS -->
+    <!-- Links an external resource such as a CSS file -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+    <!-- FontAwesome for Social Icons -->
+    <!-- Links an external resource such as a CSS file -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.2/css/all.min.css">
+    <!-- Custom Style Sheet -->
+    <!-- Links an external resource such as a CSS file -->
+    <link rel="stylesheet" href="css/style.css">
+<!-- Closing tag -->
+</head>
+<!-- Contains the visible content of the HTML document -->
+<body>
+
+    <!-- Shared Navigation -->
+    <!-- Container element used to group content and apply styling or layout -->
+    <div id="navbar-placeholder"></div>
+
+    <!-- Inner Hero -->
+    <!-- Semantic element used to group related content together -->
+    <section class="py-5" style="background: linear-gradient(180deg, rgba(20, 184, 166, 0.05) 0%, transparent 100%);">
+        <!-- Container element used to group content and apply styling or layout -->
+        <div class="container text-center py-4">
+            <!-- Inline container used to apply styles to a specific piece of text -->
+            <span class="interactive-badge mb-3 d-inline-block text-uppercase" style="letter-spacing: 1px;">Discover</span>
+            <!-- Main heading of the page used for SEO and visual hierarchy -->
+            <h1 class="display-5 fw-bold mb-3">Explore Our Destinations</h1>
+            <!-- Paragraph element used to display blocks of text -->
+            <p class="text-secondary mx-auto mb-0" style="max-width: 600px;">Filter through our handpicked destinations and plan your next remarkable luxury escape.</p>
+        <!-- Closing tag -->
+        </div>
+    <!-- Closing tag -->
+    </section>
+
+    <!-- Content Sections -->
+    <!-- Semantic element denoting the primary content of the document -->
+    <main class="container my-5">
+        
+        <!-- Filters Area -->
+        <!-- Semantic element used to group related content together -->
+        <section class="mb-5">
+            <!-- Container element used to group content and apply styling or layout -->
+            <div class="glass-panel p-4">
+                <!-- Container element used to group content and apply styling or layout -->
+                <div class="row g-3">
+                    <!-- Search Input -->
+                    <!-- Container element used to group content and apply styling or layout -->
+                    <div class="col-md-8">
+                        <!-- Label used to describe the purpose of an input field for accessibility -->
+                        <label for="dest-search" class="form-label form-label-custom">Search Destination</label>
+                        <!-- Container element used to group content and apply styling or layout -->
+                        <div class="input-group">
+                            <!-- Inline container used to apply styles to a specific piece of text -->
+                            <span class="input-group-text bg-transparent border-end-0 border-secondary text-secondary" style="border-color: rgba(255,255,255,0.08) !important;">
+                                <!-- Vector graphic element used to display scalable icons -->
+                                <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/></svg>
+                            <!-- Closing tag -->
+                            </span>
+                            <!-- Input field used to receive data from the user -->
+                            <input type="text" id="dest-search" class="form-control form-control-custom border-start-0 ps-0" placeholder="Type destination name or details...">
+                        <!-- Closing tag -->
+                        </div>
+                    <!-- Closing tag -->
+                    </div>
+                    <!-- Category Select -->
+                    <!-- Container element used to group content and apply styling or layout -->
+                    <div class="col-md-4">
+                        <!-- Label used to describe the purpose of an input field for accessibility -->
+                        <label for="dest-category-filter" class="form-label form-label-custom">Category</label>
+                        <!-- Dropdown element used to allow users to choose from multiple options -->
+                        <select id="dest-category-filter" class="form-select form-control-custom">
+                            <!-- Individual choice within a select dropdown -->
+                            <option value="all">All Categories</option>
+                            <!-- Individual choice within a select dropdown -->
+                            <option value="beach">Beach & Resorts</option>
+                            <!-- Individual choice within a select dropdown -->
+                            <option value="mountain">Mountain & Snow</option>
+                            <!-- Individual choice within a select dropdown -->
+                            <option value="city">Urban & City</option>
+                            <!-- Individual choice within a select dropdown -->
+                            <option value="history">Historical & Culture</option>
+                        <!-- Closing tag -->
+                        </select>
+                    <!-- Closing tag -->
+                    </div>
+                <!-- Closing tag -->
+                </div>
+            <!-- Closing tag -->
+            </div>
+        <!-- Closing tag -->
+        </section>
+
+        <!-- Destination Cards Grid -->
+        <!-- Semantic element used to group related content together -->
+        <section class="mb-5">
+            <!-- Container element used to group content and apply styling or layout -->
+            <div class="row g-4" id="destinations-grid">
+                <!-- Maldives -->
+                <!-- Container element used to group content and apply styling or layout -->
+                <div class="col-lg-4 col-md-6 destination-grid-item" data-category="beach">
+                    <!-- Container element used to group content and apply styling or layout -->
+                    <div class="card-destination">
+                        <!-- Container element used to group content and apply styling or layout -->
+                        <div class="card-image-wrap">
+                            <!-- Inline container used to apply styles to a specific piece of text -->
+                            <span class="card-badge">Beach Resort</span>
+                            <!-- Inline container used to apply styles to a specific piece of text -->
+                            <span class="card-price-tag">$1200 / person</span>
+                            <!-- Image tag used to display visual media -->
+                            <img src="assets/dest-maldives.jpg" alt="Maldives Overwater Bungalows">
+                        <!-- Closing tag -->
+                        </div>
+                        <!-- Container element used to group content and apply styling or layout -->
+                        <div class="card-body p-4">
+                            <!-- Container element used to group content and apply styling or layout -->
+                            <div class="d-flex align-items-center gap-1 mb-2">
+                                <!-- Inline container used to apply styles to a specific piece of text -->
+                                <span class="text-warning small">&#9733;&#9733;&#9733;&#9733;&#9733;</span>
+                                <!-- Inline container used to apply styles to a specific piece of text -->
+                                <span class="text-secondary small">(4.9)</span>
+                            <!-- Closing tag -->
+                            </div>
+                            <!-- Quaternary heading for smaller sections -->
+                            <h4 class="card-title h5">Maldives Islands</h4>
+                            <!-- Paragraph element used to display blocks of text -->
+                            <p class="card-text text-secondary small">Unparalleled luxury overwater bungalows suspended over vibrant teal waters and coral reefs.</p>
+                            <!-- Anchor tag used to create hyperlinks to other pages or sections -->
+                            <a href="booking.html?package=maldives" class="btn btn-secondary-custom w-100 mt-2">Book Maldives</a>
+                        <!-- Closing tag -->
+                        </div>
+                    <!-- Closing tag -->
+                    </div>
+                <!-- Closing tag -->
+                </div>
+
+                <!-- Swiss Alps -->
+                <!-- Container element used to group content and apply styling or layout -->
+                <div class="col-lg-4 col-md-6 destination-grid-item" data-category="mountain">
+                    <!-- Container element used to group content and apply styling or layout -->
+                    <div class="card-destination">
+                        <!-- Container element used to group content and apply styling or layout -->
+                        <div class="card-image-wrap">
+                            <!-- Inline container used to apply styles to a specific piece of text -->
+                            <span class="card-badge">Mountain Snow</span>
+                            <!-- Inline container used to apply styles to a specific piece of text -->
+                            <span class="card-price-tag">$1500 / person</span>
+                            <!-- Image tag used to display visual media -->
+                            <img src="assets/dest-swiss.jpg" alt="Swiss Alps Chalet">
+                        <!-- Closing tag -->
+                        </div>
+                        <!-- Container element used to group content and apply styling or layout -->
+                        <div class="card-body p-4">
+                            <!-- Container element used to group content and apply styling or layout -->
+                            <div class="d-flex align-items-center gap-1 mb-2">
+                                <!-- Inline container used to apply styles to a specific piece of text -->
+                                <span class="text-warning small">&#9733;&#9733;&#9733;&#9733;&#9733;</span>
+                                <!-- Inline container used to apply styles to a specific piece of text -->
+                                <span class="text-secondary small">(4.8)</span>
+                            <!-- Closing tag -->
+                            </div>
+                            <!-- Quaternary heading for smaller sections -->
+                            <h4 class="card-title h5">Swiss Alps Chalet</h4>
+                            <!-- Paragraph element used to display blocks of text -->
+                            <p class="card-text text-secondary small">Experience cozy nights and premium skiing slopes in Zermatt, Switzerland's top chalets.</p>
+                            <!-- Anchor tag used to create hyperlinks to other pages or sections -->
+                            <a href="booking.html?package=swiss" class="btn btn-secondary-custom w-100 mt-2">Book Swiss Alps</a>
+                        <!-- Closing tag -->
+                        </div>
+                    <!-- Closing tag -->
+                    </div>
+                <!-- Closing tag -->
+                </div>
+
+                <!-- Tokyo -->
+                <!-- Container element used to group content and apply styling or layout -->
+                <div class="col-lg-4 col-md-6 destination-grid-item" data-category="city">
+                    <!-- Container element used to group content and apply styling or layout -->
+                    <div class="card-destination">
+                        <!-- Container element used to group content and apply styling or layout -->
+                        <div class="card-image-wrap">
+                            <!-- Inline container used to apply styles to a specific piece of text -->
+                            <span class="card-badge">Urban Explore</span>
+                            <!-- Inline container used to apply styles to a specific piece of text -->
+                            <span class="card-price-tag">$1800 / person</span>
+                            <!-- Image tag used to display visual media -->
+                            <img src="assets/dest-tokyo.jpg" alt="Tokyo Neon Cityscape">
+                        <!-- Closing tag -->
+                        </div>
+                        <!-- Container element used to group content and apply styling or layout -->
+                        <div class="card-body p-4">
+                            <!-- Container element used to group content and apply styling or layout -->
+                            <div class="d-flex align-items-center gap-1 mb-2">
+                                <!-- Inline container used to apply styles to a specific piece of text -->
+                                <span class="text-warning small">&#9733;&#9733;&#9733;&#9733;&#9734;</span>
+                                <!-- Inline container used to apply styles to a specific piece of text -->
+                                <span class="text-secondary small">(4.7)</span>
+                            <!-- Closing tag -->
+                            </div>
+                            <!-- Quaternary heading for smaller sections -->
+                            <h4 class="card-title h5">Tokyo Neon City</h4>
+                            <!-- Paragraph element used to display blocks of text -->
+                            <p class="card-text text-secondary small">Walk futuristic neon streets, explore historic shrines, and sample finest Japanese dining.</p>
+                            <!-- Anchor tag used to create hyperlinks to other pages or sections -->
+                            <a href="booking.html?package=tokyo" class="btn btn-secondary-custom w-100 mt-2">Book Tokyo</a>
+                        <!-- Closing tag -->
+                        </div>
+                    <!-- Closing tag -->
+                    </div>
+                <!-- Closing tag -->
+                </div>
+
+                <!-- Cairo -->
+                <!-- Container element used to group content and apply styling or layout -->
+                <div class="col-lg-4 col-md-6 destination-grid-item" data-category="history">
+                    <!-- Container element used to group content and apply styling or layout -->
+                    <div class="card-destination">
+                        <!-- Container element used to group content and apply styling or layout -->
+                        <div class="card-image-wrap">
+                            <!-- Inline container used to apply styles to a specific piece of text -->
+                            <span class="card-badge">Historical Wonders</span>
+                            <!-- Inline container used to apply styles to a specific piece of text -->
+                            <span class="card-price-tag">$900 / person</span>
+                            <!-- Image tag used to display visual media -->
+                            <img src="assets/dest-cairo.jpg" alt="Egyptian Pyramids">
+                        <!-- Closing tag -->
+                        </div>
+                        <!-- Container element used to group content and apply styling or layout -->
+                        <div class="card-body p-4">
+                            <!-- Container element used to group content and apply styling or layout -->
+                            <div class="d-flex align-items-center gap-1 mb-2">
+                                <!-- Inline container used to apply styles to a specific piece of text -->
+                                <span class="text-warning small">&#9733;&#9733;&#9733;&#9733;&#9734;</span>
+                                <!-- Inline container used to apply styles to a specific piece of text -->
+                                <span class="text-secondary small">(4.6)</span>
+                            <!-- Closing tag -->
+                            </div>
+                            <!-- Quaternary heading for smaller sections -->
+                            <h4 class="card-title h5">Cairo & Pyramids</h4>
+                            <!-- Paragraph element used to display blocks of text -->
+                            <p class="card-text text-secondary small">Explore the ancient pyramids, marvel at the Sphinx, and cruise along the historic Nile River.</p>
+                            <!-- Anchor tag used to create hyperlinks to other pages or sections -->
+                            <a href="booking.html?package=cairo" class="btn btn-secondary-custom w-100 mt-2">Book Cairo</a>
+                        <!-- Closing tag -->
+                        </div>
+                    <!-- Closing tag -->
+                    </div>
+                <!-- Closing tag -->
+                </div>
+
+                <!-- Paris -->
+                <!-- Container element used to group content and apply styling or layout -->
+                <div class="col-lg-4 col-md-6 destination-grid-item" data-category="city">
+                    <!-- Container element used to group content and apply styling or layout -->
+                    <div class="card-destination">
+                        <!-- Container element used to group content and apply styling or layout -->
+                        <div class="card-image-wrap">
+                            <!-- Inline container used to apply styles to a specific piece of text -->
+                            <span class="card-badge">Charming Streets</span>
+                            <!-- Inline container used to apply styles to a specific piece of text -->
+                            <span class="card-price-tag">$1400 / person</span>
+                            <!-- Image tag used to display visual media -->
+                            <img src="assets/dest-paris.jpg" alt="Eiffel Tower Paris">
+                        <!-- Closing tag -->
+                        </div>
+                        <!-- Container element used to group content and apply styling or layout -->
+                        <div class="card-body p-4">
+                            <!-- Container element used to group content and apply styling or layout -->
+                            <div class="d-flex align-items-center gap-1 mb-2">
+                                <!-- Inline container used to apply styles to a specific piece of text -->
+                                <span class="text-warning small">&#9733;&#9733;&#9733;&#9733;&#9733;</span>
+                                <!-- Inline container used to apply styles to a specific piece of text -->
+                                <span class="text-secondary small">(4.9)</span>
+                            <!-- Closing tag -->
+                            </div>
+                            <!-- Quaternary heading for smaller sections -->
+                            <h4 class="card-title h5">Parisian Romance</h4>
+                            <!-- Paragraph element used to display blocks of text -->
+                            <p class="card-text text-secondary small">Bask in the glowing ambience of the Eiffel Tower, dine in fine bistros, and explore art museums.</p>
+                            <!-- Anchor tag used to create hyperlinks to other pages or sections -->
+                            <a href="booking.html?package=paris" class="btn btn-secondary-custom w-100 mt-2">Book Paris</a>
+                        <!-- Closing tag -->
+                        </div>
+                    <!-- Closing tag -->
+                    </div>
+                <!-- Closing tag -->
+                </div>
+
+                <!-- Sydney -->
+                <!-- Container element used to group content and apply styling or layout -->
+                <div class="col-lg-4 col-md-6 destination-grid-item" data-category="beach">
+                    <!-- Container element used to group content and apply styling or layout -->
+                    <div class="card-destination">
+                        <!-- Container element used to group content and apply styling or layout -->
+                        <div class="card-image-wrap">
+                            <!-- Inline container used to apply styles to a specific piece of text -->
+                            <span class="card-badge">Coastal Excursion</span>
+                            <!-- Inline container used to apply styles to a specific piece of text -->
+                            <span class="card-price-tag">$1600 / person</span>
+                            <!-- Image tag used to display visual media -->
+                            <img src="assets/dest-sydney.jpg" alt="Sydney Opera House">
+                        <!-- Closing tag -->
+                        </div>
+                        <!-- Container element used to group content and apply styling or layout -->
+                        <div class="card-body p-4">
+                            <!-- Container element used to group content and apply styling or layout -->
+                            <div class="d-flex align-items-center gap-1 mb-2">
+                                <!-- Inline container used to apply styles to a specific piece of text -->
+                                <span class="text-warning small">&#9733;&#9733;&#9733;&#9733;&#9734;</span>
+                                <!-- Inline container used to apply styles to a specific piece of text -->
+                                <span class="text-secondary small">(4.7)</span>
+                            <!-- Closing tag -->
+                            </div>
+                            <!-- Quaternary heading for smaller sections -->
+                            <h4 class="card-title h5">Sydney Harbour</h4>
+                            <!-- Paragraph element used to display blocks of text -->
+                            <p class="card-text text-secondary small">Experience the stunning Sydney Opera House views, dynamic surf beaches, and luxury marine cruises.</p>
+                            <!-- Anchor tag used to create hyperlinks to other pages or sections -->
+                            <a href="booking.html?package=sydney" class="btn btn-secondary-custom w-100 mt-2">Book Sydney</a>
+                        <!-- Closing tag -->
+                        </div>
+                    <!-- Closing tag -->
+                    </div>
+                <!-- Closing tag -->
+                </div>
+            <!-- Closing tag -->
+            </div>
+        <!-- Closing tag -->
+        </section>
+
+    <!-- Closing tag -->
+    </main>
+
+    <!-- Shared Footer -->
+    <!-- Container element used to group content and apply styling or layout -->
+    <div id="footer-placeholder"></div>
+
+    <!-- Bootstrap & Scripts -->
+    <!-- Embeds executable JavaScript code for interactivity -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+    <!-- Embeds executable JavaScript code for interactivity -->
+    <script src="js/auth.js"></script>
+    <!-- Embeds executable JavaScript code for interactivity -->
+    <script src="js/index.js"></script>
+<!-- Closing tag -->
+</body>
+<!-- Closing tag -->
+</html>

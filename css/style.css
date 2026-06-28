@@ -1,0 +1,1144 @@
+/* Sets the @import url('https CSS property */
+@import url('https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700&family=Syne:wght@700;800&display=swap');
+
+/* Style rule block definition */
+:root {
+    /* Sets the --bg-primary CSS property */
+    --bg-primary: #0a0f1d;
+    /* Sets the --bg-secondary CSS property */
+    --bg-secondary: #111827;
+    /* Sets the --bg-card CSS property */
+    --bg-card: rgba(23, 32, 51, 0.65);
+    /* Sets the --border-color CSS property */
+    --border-color: rgba(255, 255, 255, 0.08);
+    /* Sets the --border-color-hover CSS property */
+    --border-color-hover: rgba(20, 184, 166, 0.4);
+    /* Sets the --text-primary CSS property */
+    --text-primary: #f8fafc;
+    /* Sets the --text-secondary CSS property */
+    --text-secondary: #94a3b8;
+    /* Sets the --accent-teal CSS property */
+    --accent-teal: #14b8a6;
+    /* Sets the --accent-cyan CSS property */
+    --accent-cyan: #06b6d4;
+    /* Sets the --accent-blue CSS property */
+    --accent-blue: #0ea5e9;
+    /* Sets the --accent-gradient CSS property */
+    --accent-gradient: linear-gradient(135deg, #14b8a6 0%, #0ea5e9 100%);
+    /* Sets the --accent-gradient-hover CSS property */
+    --accent-gradient-hover: linear-gradient(135deg, #0ea5e9 0%, #06b6d4 100%);
+    /* Sets the --card-shadow CSS property */
+    --card-shadow: 0 8px 32px 0 rgba(0, 0, 0, 0.37);
+    /* Sets the --transition-smooth CSS property */
+    --transition-smooth: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+/* End of style rule block */
+}
+
+/* Base resets & styles */
+/* Style rule block definition */
+body {
+    /* Sets the background-color CSS property */
+    background-color: var(--bg-primary);
+    /* Sets the color CSS property */
+    color: var(--text-primary);
+    /* Sets the font-family CSS property */
+    font-family: 'Outfit', sans-serif;
+    /* Sets the overflow-x CSS property */
+    overflow-x: hidden;
+    /* Sets the min-height CSS property */
+    min-height: 100vh;
+    /* Sets the display CSS property */
+    display: flex;
+    /* Sets the flex-direction CSS property */
+    flex-direction: column;
+/* End of style rule block */
+}
+
+/* Style rule block definition */
+h1, h2, h3, h4, h5, h6, .display-font {
+    /* Sets the font-family CSS property */
+    font-family: 'Syne', sans-serif;
+    /* Sets the font-weight CSS property */
+    font-weight: 700;
+    /* Sets the color CSS property */
+    color: var(--text-primary);
+/* End of style rule block */
+}
+
+/* Style rule block definition */
+p, span, li, a, button, input, select, textarea {
+    /* Sets the font-family CSS property */
+    font-family: 'Outfit', sans-serif;
+/* End of style rule block */
+}
+
+/* Custom Scrollbar */
+/* Style rule block definition */
+::-webkit-scrollbar {
+    /* Sets the width CSS property */
+    width: 8px;
+/* End of style rule block */
+}
+/* Style rule block definition */
+::-webkit-scrollbar-track {
+    /* Sets the background CSS property */
+    background: var(--bg-primary);
+/* End of style rule block */
+}
+/* Style rule block definition */
+::-webkit-scrollbar-thumb {
+    /* Sets the background CSS property */
+    background: #1e293b;
+    /* Sets the border-radius CSS property */
+    border-radius: 4px;
+/* End of style rule block */
+}
+/* Style rule block definition */
+::-webkit-scrollbar-thumb:hover {
+    /* Sets the background CSS property */
+    background: var(--accent-teal);
+/* End of style rule block */
+}
+
+/* Glassmorphism Classes */
+/* Style rule block definition */
+.glass-panel {
+    /* Sets the background CSS property */
+    background: var(--bg-card);
+    /* Sets the backdrop-filter CSS property */
+    backdrop-filter: blur(12px);
+    /* Sets the -webkit-backdrop-filter CSS property */
+    -webkit-backdrop-filter: blur(12px);
+    /* Sets the border CSS property */
+    border: 1px solid var(--border-color);
+    /* Sets the border-radius CSS property */
+    border-radius: 16px;
+    /* Sets the box-shadow CSS property */
+    box-shadow: var(--card-shadow);
+    /* Sets the transition CSS property */
+    transition: var(--transition-smooth);
+/* End of style rule block */
+}
+
+/* Style rule block definition */
+.glass-panel:hover {
+    /* Sets the border-color CSS property */
+    border-color: var(--border-color-hover);
+    /* Sets the box-shadow CSS property */
+    box-shadow: 0 10px 30px rgba(20, 184, 166, 0.15);
+/* End of style rule block */
+}
+
+/* Navigation Bar */
+/* Style rule block definition */
+.navbar-custom {
+    /* Sets the background CSS property */
+    background: rgba(10, 15, 29, 0.85);
+    /* Sets the backdrop-filter CSS property */
+    backdrop-filter: blur(16px);
+    /* Sets the -webkit-backdrop-filter CSS property */
+    -webkit-backdrop-filter: blur(16px);
+    /* Sets the border-bottom CSS property */
+    border-bottom: 1px solid var(--border-color);
+    /* Sets the padding CSS property */
+    padding: 0.8rem 0;
+    /* Sets the z-index CSS property */
+    z-index: 1050;
+    /* Sets the transition CSS property */
+    transition: var(--transition-smooth);
+/* End of style rule block */
+}
+
+/* Style rule block definition */
+.navbar-custom .navbar-brand {
+    /* Sets the font-family CSS property */
+    font-family: 'Syne', sans-serif;
+    /* Sets the font-weight CSS property */
+    font-weight: 800;
+    /* Sets the font-size CSS property */
+    font-size: 1.6rem;
+    /* Sets the background CSS property */
+    background: var(--accent-gradient);
+    /* Sets the -webkit-background-clip CSS property */
+    -webkit-background-clip: text;
+    /* Sets the -webkit-text-fill-color CSS property */
+    -webkit-text-fill-color: transparent;
+    /* Sets the display CSS property */
+    display: flex;
+    /* Sets the align-items CSS property */
+    align-items: center;
+    /* Sets the gap CSS property */
+    gap: 8px;
+/* End of style rule block */
+}
+
+/* Style rule block definition */
+.navbar-custom .nav-link {
+    /* Sets the color CSS property */
+    color: var(--text-secondary);
+    /* Sets the font-weight CSS property */
+    font-weight: 500;
+    /* Sets the font-size CSS property */
+    font-size: 0.95rem;
+    /* Sets the padding CSS property */
+    padding: 0.5rem 1rem !important;
+    /* Sets the border-radius CSS property */
+    border-radius: 8px;
+    /* Sets the transition CSS property */
+    transition: var(--transition-smooth);
+    /* Sets the margin CSS property */
+    margin: 0 0.1rem;
+/* End of style rule block */
+}
+
+/* CSS instruction */
+.navbar-custom .nav-link:hover,
+/* Style rule block definition */
+.navbar-custom .nav-link.active {
+    /* Sets the color CSS property */
+    color: var(--text-primary);
+    /* Sets the background CSS property */
+    background: rgba(255, 255, 255, 0.05);
+/* End of style rule block */
+}
+
+/* Style rule block definition */
+.navbar-custom .nav-link.active {
+    /* Sets the border-bottom CSS property */
+    border-bottom: 2px solid var(--accent-teal);
+    /* Sets the border-radius CSS property */
+    border-radius: 8px 8px 0 0;
+/* End of style rule block */
+}
+
+/* Style rule block definition */
+.btn-auth-nav {
+    /* Sets the border CSS property */
+    border: 1px solid var(--accent-teal);
+    /* Sets the color CSS property */
+    color: var(--text-primary);
+    /* Sets the background CSS property */
+    background: transparent;
+    /* Sets the padding CSS property */
+    padding: 0.4rem 1.2rem;
+    /* Sets the border-radius CSS property */
+    border-radius: 8px;
+    /* Sets the font-weight CSS property */
+    font-weight: 500;
+    /* Sets the font-size CSS property */
+    font-size: 0.95rem;
+    /* Sets the transition CSS property */
+    transition: var(--transition-smooth);
+/* End of style rule block */
+}
+
+/* Style rule block definition */
+.btn-auth-nav:hover {
+    /* Sets the background CSS property */
+    background: var(--accent-gradient);
+    /* Sets the border-color CSS property */
+    border-color: transparent;
+    /* Sets the box-shadow CSS property */
+    box-shadow: 0 0 15px rgba(20, 184, 166, 0.4);
+    /* Sets the transform CSS property */
+    transform: translateY(-2px);
+    /* Sets the color CSS property */
+    color: #fff;
+/* End of style rule block */
+}
+
+/* Buttons */
+/* Style rule block definition */
+.btn-primary-custom {
+    /* Sets the background CSS property */
+    background: var(--accent-gradient);
+    /* Sets the border CSS property */
+    border: none;
+    /* Sets the color CSS property */
+    color: #ffffff;
+    /* Sets the padding CSS property */
+    padding: 0.75rem 1.8rem;
+    /* Sets the border-radius CSS property */
+    border-radius: 10px;
+    /* Sets the font-weight CSS property */
+    font-weight: 600;
+    /* Sets the letter-spacing CSS property */
+    letter-spacing: 0.5px;
+    /* Sets the transition CSS property */
+    transition: var(--transition-smooth);
+    /* Sets the position CSS property */
+    position: relative;
+    /* Sets the overflow CSS property */
+    overflow: hidden;
+/* End of style rule block */
+}
+
+/* Style rule block definition */
+.btn-primary-custom:hover {
+    /* Sets the background CSS property */
+    background: var(--accent-gradient-hover);
+    /* Sets the box-shadow CSS property */
+    box-shadow: 0 0 20px rgba(6, 182, 212, 0.4);
+    /* Sets the transform CSS property */
+    transform: translateY(-2px);
+    /* Sets the color CSS property */
+    color: #ffffff;
+/* End of style rule block */
+}
+
+/* Style rule block definition */
+.btn-secondary-custom {
+    /* Sets the background CSS property */
+    background: rgba(255, 255, 255, 0.05);
+    /* Sets the border CSS property */
+    border: 1px solid var(--border-color);
+    /* Sets the color CSS property */
+    color: var(--text-primary);
+    /* Sets the padding CSS property */
+    padding: 0.75rem 1.8rem;
+    /* Sets the border-radius CSS property */
+    border-radius: 10px;
+    /* Sets the font-weight CSS property */
+    font-weight: 600;
+    /* Sets the transition CSS property */
+    transition: var(--transition-smooth);
+/* End of style rule block */
+}
+
+/* Style rule block definition */
+.btn-secondary-custom:hover {
+    /* Sets the background CSS property */
+    background: rgba(255, 255, 255, 0.1);
+    /* Sets the border-color CSS property */
+    border-color: var(--text-secondary);
+    /* Sets the color CSS property */
+    color: var(--text-primary);
+    /* Sets the transform CSS property */
+    transform: translateY(-2px);
+/* End of style rule block */
+}
+
+/* Hero Section */
+/* Style rule block definition */
+.hero-section {
+    /* Sets the position CSS property */
+    position: relative;
+    /* Sets the padding CSS property */
+    padding: 10rem 0 8rem 0;
+    /* Sets the background-size CSS property */
+    background-size: cover;
+    /* Sets the background-position CSS property */
+    background-position: center;
+    /* Sets the background-repeat CSS property */
+    background-repeat: no-repeat;
+    /* Sets the overflow CSS property */
+    overflow: hidden;
+/* End of style rule block */
+}
+
+/* Style rule block definition */
+.hero-section::before {
+    /* Sets the content CSS property */
+    content: '';
+    /* Sets the position CSS property */
+    position: absolute;
+    /* Sets the top CSS property */
+    top: 0;
+    /* Sets the left CSS property */
+    left: 0;
+    /* Sets the right CSS property */
+    right: 0;
+    /* Sets the bottom CSS property */
+    bottom: 0;
+    /* Sets the background CSS property */
+    background: linear-gradient(180deg, rgba(10, 15, 29, 0.6) 0%, rgba(10, 15, 29, 0.95) 100%);
+    /* Sets the z-index CSS property */
+    z-index: 1;
+/* End of style rule block */
+}
+
+/* Style rule block definition */
+.hero-content {
+    /* Sets the position CSS property */
+    position: relative;
+    /* Sets the z-index CSS property */
+    z-index: 2;
+/* End of style rule block */
+}
+
+/* Style rule block definition */
+.hero-title {
+    /* Sets the font-size CSS property */
+    font-size: 4.5rem;
+    /* Sets the line-height CSS property */
+    line-height: 1.1;
+    /* Sets the margin-bottom CSS property */
+    margin-bottom: 1.5rem;
+    /* Sets the background CSS property */
+    background: linear-gradient(135deg, #ffffff 30%, #a5f3fc 100%);
+    /* Sets the -webkit-background-clip CSS property */
+    -webkit-background-clip: text;
+    /* Sets the -webkit-text-fill-color CSS property */
+    -webkit-text-fill-color: transparent;
+/* End of style rule block */
+}
+
+/* Style rule block definition */
+@media (max-width: 768px) {
+    /* Style rule block definition */
+    .hero-title {
+        /* Sets the font-size CSS property */
+        font-size: 3rem;
+    /* End of style rule block */
+    }
+    /* Style rule block definition */
+    .hero-section {
+        /* Sets the padding CSS property */
+        padding: 7rem 0 5rem 0;
+    /* End of style rule block */
+    }
+/* End of style rule block */
+}
+
+/* Style rule block definition */
+.hero-tagline {
+    /* Sets the font-size CSS property */
+    font-size: 1.25rem;
+    /* Sets the color CSS property */
+    color: var(--text-secondary);
+    /* Sets the max-width CSS property */
+    max-width: 600px;
+    /* Sets the margin-bottom CSS property */
+    margin-bottom: 2rem;
+/* End of style rule block */
+}
+
+/* Cards Custom */
+/* Style rule block definition */
+.card-destination, .card-package, .card-service, .card-team {
+    /* Sets the border-radius CSS property */
+    border-radius: 16px;
+    /* Sets the overflow CSS property */
+    overflow: hidden;
+    /* Sets the background CSS property */
+    background: var(--bg-card);
+    /* Sets the border CSS property */
+    border: 1px solid var(--border-color);
+    /* Sets the transition CSS property */
+    transition: var(--transition-smooth);
+    /* Sets the height CSS property */
+    height: 100%;
+/* End of style rule block */
+}
+
+/* Style rule block definition */
+.card-destination:hover, .card-package:hover, .card-service:hover, .card-team:hover {
+    /* Sets the transform CSS property */
+    transform: translateY(-8px);
+    /* Sets the border-color CSS property */
+    border-color: var(--border-color-hover);
+    /* Sets the box-shadow CSS property */
+    box-shadow: 0 12px 30px rgba(20, 184, 166, 0.15);
+/* End of style rule block */
+}
+
+/* Style rule block definition */
+.card-image-wrap {
+    /* Sets the position CSS property */
+    position: relative;
+    /* Sets the overflow CSS property */
+    overflow: hidden;
+    /* Sets the height CSS property */
+    height: 220px;
+/* End of style rule block */
+}
+
+/* Style rule block definition */
+.card-image-wrap img {
+    /* Sets the width CSS property */
+    width: 100%;
+    /* Sets the height CSS property */
+    height: 100%;
+    /* Sets the object-fit CSS property */
+    object-fit: cover;
+    /* Sets the transition CSS property */
+    transition: var(--transition-smooth);
+/* End of style rule block */
+}
+
+/* CSS instruction */
+.card-destination:hover .card-image-wrap img,
+/* Style rule block definition */
+.card-package:hover .card-image-wrap img {
+    /* Sets the transform CSS property */
+    transform: scale(1.1);
+/* End of style rule block */
+}
+
+/* Style rule block definition */
+.card-badge {
+    /* Sets the position CSS property */
+    position: absolute;
+    /* Sets the top CSS property */
+    top: 15px;
+    /* Sets the right CSS property */
+    right: 15px;
+    /* Sets the background CSS property */
+    background: rgba(10, 15, 29, 0.85);
+    /* Sets the backdrop-filter CSS property */
+    backdrop-filter: blur(8px);
+    /* Sets the padding CSS property */
+    padding: 0.4rem 0.8rem;
+    /* Sets the border-radius CSS property */
+    border-radius: 30px;
+    /* Sets the font-size CSS property */
+    font-size: 0.8rem;
+    /* Sets the font-weight CSS property */
+    font-weight: 600;
+    /* Sets the color CSS property */
+    color: var(--accent-teal);
+    /* Sets the border CSS property */
+    border: 1px solid rgba(20, 184, 166, 0.3);
+/* End of style rule block */
+}
+
+/* Style rule block definition */
+.card-price-tag {
+    /* Sets the position CSS property */
+    position: absolute;
+    /* Sets the bottom CSS property */
+    bottom: 15px;
+    /* Sets the left CSS property */
+    left: 15px;
+    /* Sets the background CSS property */
+    background: var(--accent-gradient);
+    /* Sets the padding CSS property */
+    padding: 0.4rem 0.9rem;
+    /* Sets the border-radius CSS property */
+    border-radius: 8px;
+    /* Sets the font-size CSS property */
+    font-size: 0.9rem;
+    /* Sets the font-weight CSS property */
+    font-weight: 700;
+    /* Sets the color CSS property */
+    color: #fff;
+    /* Sets the box-shadow CSS property */
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.3);
+/* End of style rule block */
+}
+
+/* Service Info Card */
+/* Style rule block definition */
+.card-service {
+    /* Sets the padding CSS property */
+    padding: 2.5rem 2rem;
+    /* Sets the text-align CSS property */
+    text-align: center;
+/* End of style rule block */
+}
+
+/* Style rule block definition */
+.service-icon-wrap {
+    /* Sets the width CSS property */
+    width: 70px;
+    /* Sets the height CSS property */
+    height: 70px;
+    /* Sets the background CSS property */
+    background: rgba(20, 184, 166, 0.1);
+    /* Sets the border CSS property */
+    border: 1px solid rgba(20, 184, 166, 0.2);
+    /* Sets the border-radius CSS property */
+    border-radius: 50%;
+    /* Sets the display CSS property */
+    display: flex;
+    /* Sets the align-items CSS property */
+    align-items: center;
+    /* Sets the justify-content CSS property */
+    justify-content: center;
+    /* Sets the margin CSS property */
+    margin: 0 auto 1.5rem auto;
+    /* Sets the font-size CSS property */
+    font-size: 1.8rem;
+    /* Sets the color CSS property */
+    color: var(--accent-teal);
+    /* Sets the transition CSS property */
+    transition: var(--transition-smooth);
+/* End of style rule block */
+}
+
+/* Style rule block definition */
+.card-service:hover .service-icon-wrap {
+    /* Sets the background CSS property */
+    background: var(--accent-gradient);
+    /* Sets the color CSS property */
+    color: #fff;
+    /* Sets the box-shadow CSS property */
+    box-shadow: 0 0 20px rgba(20, 184, 166, 0.4);
+    /* Sets the transform CSS property */
+    transform: rotate(360deg);
+/* End of style rule block */
+}
+
+/* Tables style */
+/* Style rule block definition */
+.table-custom {
+    /* Sets the background CSS property */
+    background: var(--bg-card);
+    /* Sets the border CSS property */
+    border: 1px solid var(--border-color);
+    /* Sets the border-radius CSS property */
+    border-radius: 12px;
+    /* Sets the overflow CSS property */
+    overflow: hidden;
+    /* Sets the border-collapse CSS property */
+    border-collapse: separate;
+    /* Sets the border-spacing CSS property */
+    border-spacing: 0;
+/* End of style rule block */
+}
+
+/* Style rule block definition */
+.table-custom th {
+    /* Sets the background CSS property */
+    background: rgba(17, 24, 39, 0.8) !important;
+    /* Sets the color CSS property */
+    color: var(--text-primary) !important;
+    /* Sets the font-family CSS property */
+    font-family: 'Syne', sans-serif;
+    /* Sets the font-size CSS property */
+    font-size: 0.95rem;
+    /* Sets the font-weight CSS property */
+    font-weight: 700;
+    /* Sets the padding CSS property */
+    padding: 1.2rem 1rem;
+    /* Sets the border-bottom CSS property */
+    border-bottom: 1px solid var(--border-color);
+/* End of style rule block */
+}
+
+/* Style rule block definition */
+.table-custom td {
+    /* Sets the background CSS property */
+    background: transparent !important;
+    /* Sets the color CSS property */
+    color: var(--text-secondary);
+    /* Sets the padding CSS property */
+    padding: 1.2rem 1rem;
+    /* Sets the border-bottom CSS property */
+    border-bottom: 1px solid var(--border-color);
+    /* Sets the vertical-align CSS property */
+    vertical-align: middle;
+/* End of style rule block */
+}
+
+/* Style rule block definition */
+.table-custom tr:last-child td {
+    /* Sets the border-bottom CSS property */
+    border-bottom: none;
+/* End of style rule block */
+}
+
+/* Style rule block definition */
+.table-custom tr:hover td {
+    /* Sets the color CSS property */
+    color: var(--text-primary);
+    /* Sets the background CSS property */
+    background: rgba(255, 255, 255, 0.02) !important;
+/* End of style rule block */
+}
+
+/* Offer Banner */
+/* Style rule block definition */
+.offer-banner {
+    /* Sets the position CSS property */
+    position: relative;
+    /* Sets the border-radius CSS property */
+    border-radius: 20px;
+    /* Sets the background CSS property */
+    background: linear-gradient(135deg, rgba(20, 184, 166, 0.15) 0%, rgba(14, 165, 233, 0.15) 100%);
+    /* Sets the border CSS property */
+    border: 1px dashed var(--accent-teal);
+    /* Sets the overflow CSS property */
+    overflow: hidden;
+    /* Sets the padding CSS property */
+    padding: 3rem;
+/* End of style rule block */
+}
+
+/* Style rule block definition */
+.offer-banner::before {
+    /* Sets the content CSS property */
+    content: '';
+    /* Sets the position CSS property */
+    position: absolute;
+    /* Sets the width CSS property */
+    width: 200px;
+    /* Sets the height CSS property */
+    height: 200px;
+    /* Sets the background CSS property */
+    background: var(--accent-teal);
+    /* Sets the filter CSS property */
+    filter: blur(100px);
+    /* Sets the opacity CSS property */
+    opacity: 0.15;
+    /* Sets the top CSS property */
+    top: -50px;
+    /* Sets the right CSS property */
+    right: -50px;
+/* End of style rule block */
+}
+
+/* Style rule block definition */
+.promo-code {
+    /* Sets the background CSS property */
+    background: rgba(255, 255, 255, 0.08);
+    /* Sets the border CSS property */
+    border: 1px solid rgba(255, 255, 255, 0.15);
+    /* Sets the padding CSS property */
+    padding: 0.5rem 1.5rem;
+    /* Sets the border-radius CSS property */
+    border-radius: 8px;
+    /* Sets the font-family CSS property */
+    font-family: monospace;
+    /* Sets the font-size CSS property */
+    font-size: 1.2rem;
+    /* Sets the font-weight CSS property */
+    font-weight: 700;
+    /* Sets the color CSS property */
+    color: var(--text-primary);
+    /* Sets the display CSS property */
+    display: inline-block;
+    /* Sets the letter-spacing CSS property */
+    letter-spacing: 2px;
+/* End of style rule block */
+}
+
+/* Form Styles */
+/* Style rule block definition */
+.form-control-custom {
+    /* Sets the background CSS property */
+    background: rgba(17, 24, 39, 0.6);
+    /* Sets the border CSS property */
+    border: 1px solid var(--border-color);
+    /* Sets the color CSS property */
+    color: var(--text-primary);
+    /* Sets the padding CSS property */
+    padding: 0.75rem 1.2rem;
+    /* Sets the border-radius CSS property */
+    border-radius: 10px;
+    /* Sets the transition CSS property */
+    transition: var(--transition-smooth);
+/* End of style rule block */
+}
+
+/* Style rule block definition */
+.form-control-custom:focus {
+    /* Sets the background CSS property */
+    background: rgba(17, 24, 39, 0.8);
+    /* Sets the border-color CSS property */
+    border-color: var(--accent-teal);
+    /* Sets the box-shadow CSS property */
+    box-shadow: 0 0 10px rgba(20, 184, 166, 0.25);
+    /* Sets the color CSS property */
+    color: var(--text-primary);
+    /* Sets the outline CSS property */
+    outline: none;
+/* End of style rule block */
+}
+
+/* Style rule block definition */
+.form-control-custom::placeholder {
+    /* Sets the color CSS property */
+    color: #64748b;
+/* End of style rule block */
+}
+
+/* Style rule block definition */
+.form-select.form-control-custom {
+    /* Sets the background-image CSS property */
+    background-image: url("data:image/svg+xml,%3csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'%3e%3cpath fill='none' stroke='%2394a3b8' stroke-linecap='round' stroke-linejoin='round' stroke-width='2' d='m2 5 6 6 6-6'/%3e%3c/svg%3e");
+    /* Sets the background-repeat CSS property */
+    background-repeat: no-repeat;
+    /* Sets the background-position CSS property */
+    background-position: right 1rem center;
+    /* Sets the background-size CSS property */
+    background-size: 16px 12px;
+/* End of style rule block */
+}
+
+/* Style rule block definition */
+.form-label-custom {
+    /* Sets the color CSS property */
+    color: var(--text-secondary);
+    /* Sets the font-weight CSS property */
+    font-weight: 500;
+    /* Sets the margin-bottom CSS property */
+    margin-bottom: 0.5rem;
+/* End of style rule block */
+}
+
+/* Form Validation Indicators */
+/* Style rule block definition */
+.form-control-custom.is-invalid {
+    /* Sets the border-color CSS property */
+    border-color: #ef4444 !important;
+    /* Sets the background-image CSS property */
+    background-image: none !important;
+/* End of style rule block */
+}
+
+/* Style rule block definition */
+.form-control-custom.is-valid {
+    /* Sets the border-color CSS property */
+    border-color: #10b981 !important;
+    /* Sets the background-image CSS property */
+    background-image: none !important;
+/* End of style rule block */
+}
+
+/* Style rule block definition */
+.invalid-feedback-custom {
+    /* Sets the color CSS property */
+    color: #ef4444;
+    /* Sets the font-size CSS property */
+    font-size: 0.85rem;
+    /* Sets the margin-top CSS property */
+    margin-top: 0.4rem;
+    /* Sets the display CSS property */
+    display: none;
+/* End of style rule block */
+}
+
+/* Style rule block definition */
+.form-control-custom.is-invalid ~ .invalid-feedback-custom {
+    /* Sets the display CSS property */
+    display: block;
+/* End of style rule block */
+}
+
+/* Auth Pages (Login/Signup) specific */
+/* Style rule block definition */
+.auth-wrapper {
+    /* Sets the min-height CSS property */
+    min-height: 100vh;
+    /* Sets the display CSS property */
+    display: flex;
+    /* Sets the align-items CSS property */
+    align-items: center;
+    /* Sets the justify-content CSS property */
+    justify-content: center;
+    /* Sets the padding CSS property */
+    padding: 4rem 1rem;
+    /* Sets the position CSS property */
+    position: relative;
+    /* CSS instruction */
+    background: radial-gradient(circle at 10% 20%, rgba(20, 184, 166, 0.05) 0%, transparent 40%),
+                /* CSS instruction */
+                radial-gradient(circle at 90% 80%, rgba(14, 165, 233, 0.05) 0%, transparent 40%),
+                /* CSS instruction */
+                var(--bg-primary);
+/* End of style rule block */
+}
+
+/* Style rule block definition */
+.auth-card {
+    /* Sets the width CSS property */
+    width: 100%;
+    /* Sets the max-width CSS property */
+    max-width: 480px;
+    /* Sets the padding CSS property */
+    padding: 3rem 2.5rem;
+/* End of style rule block */
+}
+
+/* Style rule block definition */
+.auth-header {
+    /* Sets the text-align CSS property */
+    text-align: center;
+    /* Sets the margin-bottom CSS property */
+    margin-bottom: 2.5rem;
+/* End of style rule block */
+}
+
+/* Style rule block definition */
+.auth-header h2 {
+    /* Sets the font-size CSS property */
+    font-size: 2.2rem;
+    /* Sets the margin-bottom CSS property */
+    margin-bottom: 0.5rem;
+    /* Sets the background CSS property */
+    background: var(--accent-gradient);
+    /* Sets the -webkit-background-clip CSS property */
+    -webkit-background-clip: text;
+    /* Sets the -webkit-text-fill-color CSS property */
+    -webkit-text-fill-color: transparent;
+/* End of style rule block */
+}
+
+/* Footer style */
+/* Style rule block definition */
+.footer-custom {
+    /* Sets the background CSS property */
+    background: #070a14;
+    /* Sets the border-top CSS property */
+    border-top: 1px solid var(--border-color);
+    /* Sets the padding CSS property */
+    padding: 5rem 0 2rem 0;
+    /* Sets the margin-top CSS property */
+    margin-top: auto;
+/* End of style rule block */
+}
+
+/* Style rule block definition */
+.footer-logo {
+    /* Sets the font-family CSS property */
+    font-family: 'Syne', sans-serif;
+    /* Sets the font-weight CSS property */
+    font-weight: 800;
+    /* Sets the font-size CSS property */
+    font-size: 1.8rem;
+    /* Sets the background CSS property */
+    background: var(--accent-gradient);
+    /* Sets the -webkit-background-clip CSS property */
+    -webkit-background-clip: text;
+    /* Sets the -webkit-text-fill-color CSS property */
+    -webkit-text-fill-color: transparent;
+    /* Sets the text-decoration CSS property */
+    text-decoration: none;
+    /* Sets the display CSS property */
+    display: inline-block;
+    /* Sets the margin-bottom CSS property */
+    margin-bottom: 1.5rem;
+/* End of style rule block */
+}
+
+/* Style rule block definition */
+.footer-link {
+    /* Sets the color CSS property */
+    color: var(--text-secondary);
+    /* Sets the text-decoration CSS property */
+    text-decoration: none;
+    /* Sets the transition CSS property */
+    transition: var(--transition-smooth);
+    /* Sets the display CSS property */
+    display: block;
+    /* Sets the margin-bottom CSS property */
+    margin-bottom: 0.75rem;
+/* End of style rule block */
+}
+
+/* Style rule block definition */
+.footer-link:hover {
+    /* Sets the color CSS property */
+    color: var(--accent-teal);
+    /* Sets the padding-left CSS property */
+    padding-left: 5px;
+/* End of style rule block */
+}
+
+/* Style rule block definition */
+.footer-social-icon {
+    /* Sets the width CSS property */
+    width: 40px;
+    /* Sets the height CSS property */
+    height: 40px;
+    /* Sets the background CSS property */
+    background: rgba(255, 255, 255, 0.03);
+    /* Sets the border CSS property */
+    border: 1px solid var(--border-color);
+    /* Sets the border-radius CSS property */
+    border-radius: 50%;
+    /* Sets the display CSS property */
+    display: inline-flex;
+    /* Sets the align-items CSS property */
+    align-items: center;
+    /* Sets the justify-content CSS property */
+    justify-content: center;
+    /* Sets the color CSS property */
+    color: var(--text-secondary);
+    /* Sets the margin-right CSS property */
+    margin-right: 0.5rem;
+    /* Sets the transition CSS property */
+    transition: var(--transition-smooth);
+    /* Sets the text-decoration CSS property */
+    text-decoration: none;
+/* End of style rule block */
+}
+
+/* Style rule block definition */
+.footer-social-icon:hover {
+    /* Sets the background CSS property */
+    background: var(--accent-gradient);
+    /* Sets the color CSS property */
+    color: #fff;
+    /* Sets the transform CSS property */
+    transform: translateY(-3px);
+    /* Sets the box-shadow CSS property */
+    box-shadow: 0 4px 10px rgba(20, 184, 166, 0.3);
+/* End of style rule block */
+}
+
+/* Stats Counter */
+/* Style rule block definition */
+.counter-box {
+    /* Sets the text-align CSS property */
+    text-align: center;
+    /* Sets the padding CSS property */
+    padding: 2rem 1.5rem;
+/* End of style rule block */
+}
+
+/* Style rule block definition */
+.counter-num {
+    /* Sets the font-size CSS property */
+    font-size: 3rem;
+    /* Sets the font-weight CSS property */
+    font-weight: 800;
+    /* Sets the background CSS property */
+    background: var(--accent-gradient);
+    /* Sets the -webkit-background-clip CSS property */
+    -webkit-background-clip: text;
+    /* Sets the -webkit-text-fill-color CSS property */
+    -webkit-text-fill-color: transparent;
+    /* Sets the margin-bottom CSS property */
+    margin-bottom: 0.5rem;
+/* End of style rule block */
+}
+
+/* Accordion Custom (FAQ) */
+/* Style rule block definition */
+.accordion-custom .accordion-item {
+    /* Sets the background CSS property */
+    background: var(--bg-card);
+    /* Sets the border CSS property */
+    border: 1px solid var(--border-color);
+    /* Sets the margin-bottom CSS property */
+    margin-bottom: 1rem;
+    /* Sets the border-radius CSS property */
+    border-radius: 12px !important;
+    /* Sets the overflow CSS property */
+    overflow: hidden;
+/* End of style rule block */
+}
+
+/* Style rule block definition */
+.accordion-custom .accordion-button {
+    /* Sets the background CSS property */
+    background: transparent;
+    /* Sets the color CSS property */
+    color: var(--text-primary);
+    /* Sets the font-weight CSS property */
+    font-weight: 600;
+    /* Sets the box-shadow CSS property */
+    box-shadow: none;
+    /* Sets the padding CSS property */
+    padding: 1.2rem 1.5rem;
+/* End of style rule block */
+}
+
+/* Style rule block definition */
+.accordion-custom .accordion-button:not(.collapsed) {
+    /* Sets the color CSS property */
+    color: var(--accent-teal);
+    /* Sets the border-bottom CSS property */
+    border-bottom: 1px solid var(--border-color);
+/* End of style rule block */
+}
+
+/* Style rule block definition */
+.accordion-custom .accordion-button::after {
+    /* Sets the filter CSS property */
+    filter: invert(1) brightness(2);
+/* End of style rule block */
+}
+
+/* Style rule block definition */
+.accordion-custom .accordion-body {
+    /* Sets the color CSS property */
+    color: var(--text-secondary);
+    /* Sets the padding CSS property */
+    padding: 1.5rem;
+    /* Sets the background CSS property */
+    background: rgba(255, 255, 255, 0.01);
+/* End of style rule block */
+}
+
+/* Interactive elements: live price alert, maps, team info overlay */
+/* Style rule block definition */
+.interactive-badge {
+    /* Sets the background CSS property */
+    background: rgba(20, 184, 166, 0.1);
+    /* Sets the color CSS property */
+    color: var(--accent-teal);
+    /* Sets the padding CSS property */
+    padding: 0.3rem 0.8rem;
+    /* Sets the border-radius CSS property */
+    border-radius: 6px;
+    /* Sets the font-size CSS property */
+    font-size: 0.85rem;
+    /* Sets the font-weight CSS property */
+    font-weight: 600;
+    /* Sets the border CSS property */
+    border: 1px solid rgba(20, 184, 166, 0.2);
+/* End of style rule block */
+}
+
+/* Animations */
+/* Style rule block definition */
+@keyframes float {
+    /* Style rule block definition */
+    0%, 100% { transform: translateY(0); }
+    /* Style rule block definition */
+    50% { transform: translateY(-10px); }
+/* End of style rule block */
+}
+
+/* Style rule block definition */
+.animate-float {
+    /* Sets the animation CSS property */
+    animation: float 4s ease-in-out infinite;
+/* End of style rule block */
+}
+
+/* Style rule block definition */
+.pulse-glow {
+    /* Sets the position CSS property */
+    position: relative;
+/* End of style rule block */
+}
+
+/* Style rule block definition */
+.pulse-glow::after {
+    /* Sets the content CSS property */
+    content: '';
+    /* Sets the position CSS property */
+    position: absolute;
+    /* Sets the top CSS property */
+    top: -5px;
+    /* Sets the left CSS property */
+    left: -5px;
+    /* Sets the right CSS property */
+    right: -5px;
+    /* Sets the bottom CSS property */
+    bottom: -5px;
+    /* Sets the border-radius CSS property */
+    border-radius: inherit;
+    /* Sets the border CSS property */
+    border: 1px solid var(--accent-teal);
+    /* Sets the opacity CSS property */
+    opacity: 0;
+    /* Sets the animation CSS property */
+    animation: pulse 2s cubic-bezier(0.24, 0, 0.38, 1) infinite;
+/* End of style rule block */
+}
+
+/* Style rule block definition */
+@keyframes pulse {
+    /* Style rule block definition */
+    0% { transform: scale(0.95); opacity: 0.5; }
+    /* Style rule block definition */
+    50% { transform: scale(1.05); opacity: 0; }
+    /* Style rule block definition */
+    100% { transform: scale(0.95); opacity: 0; }
+/* End of style rule block */
+}

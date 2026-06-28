@@ -1,0 +1,323 @@
+<!DOCTYPE html>
+<!-- Root element of the HTML document -->
+<html lang="en">
+<!-- Contains meta-information about the document -->
+<head>
+    <!-- Provides metadata about the HTML document -->
+    <meta charset="UTF-8">
+    <!-- Provides metadata about the HTML document -->
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <!-- Defines the title of the web page shown in the browser tab -->
+    <title>Book Now - Travel Ease</title>
+    <!-- Provides metadata about the HTML document -->
+    <meta name="description" content="Secure your luxury destination booking. Input travel details, select your package level, and get instant price estimations.">
+    <!-- Bootstrap 5 CSS -->
+    <!-- Links an external resource such as a CSS file -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+    <!-- FontAwesome for Social Icons -->
+    <!-- Links an external resource such as a CSS file -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.2/css/all.min.css">
+    <!-- Custom Style Sheet -->
+    <!-- Links an external resource such as a CSS file -->
+    <link rel="stylesheet" href="css/style.css">
+<!-- Closing tag -->
+</head>
+<!-- Contains the visible content of the HTML document -->
+<body>
+
+    <!-- Shared Navigation -->
+    <!-- Container element used to group content and apply styling or layout -->
+    <div id="navbar-placeholder"></div>
+
+    <!-- Inner Hero -->
+    <!-- Semantic element used to group related content together -->
+    <section class="py-5" style="background: linear-gradient(180deg, rgba(20, 184, 166, 0.05) 0%, transparent 100%);">
+        <!-- Container element used to group content and apply styling or layout -->
+        <div class="container text-center py-4">
+            <!-- Inline container used to apply styles to a specific piece of text -->
+            <span class="interactive-badge mb-3 d-inline-block text-uppercase" style="letter-spacing: 1px;">Reservations</span>
+            <!-- Main heading of the page used for SEO and visual hierarchy -->
+            <h1 class="display-5 fw-bold mb-3">Book Your Next Adventure</h1>
+            <!-- Paragraph element used to display blocks of text -->
+            <p class="text-secondary mx-auto mb-0" style="max-width: 600px;">Fill out the booking form below to secure your vacation packages. Live price calculation updates instantly.</p>
+        <!-- Closing tag -->
+        </div>
+    <!-- Closing tag -->
+    </section>
+
+    <!-- Content Sections -->
+    <!-- Semantic element denoting the primary content of the document -->
+    <main class="container my-5">
+        <!-- Container element used to group content and apply styling or layout -->
+        <div class="row g-5">
+            
+            <!-- Booking Form -->
+            <!-- Container element used to group content and apply styling or layout -->
+            <div class="col-lg-7">
+                <!-- Container element used to group content and apply styling or layout -->
+                <div class="glass-panel p-5 h-100">
+                    <!-- Tertiary heading for sub-sections -->
+                    <h3 class="mb-4">Traveller Information</h3>
+                    <!-- Form element used to collect user input -->
+                    <form id="booking-form" novalidate>
+                        <!-- Container element used to group content and apply styling or layout -->
+                        <div class="row g-3">
+                            <!-- Full Name -->
+                            <!-- Container element used to group content and apply styling or layout -->
+                            <div class="col-md-6">
+                                <!-- Label used to describe the purpose of an input field for accessibility -->
+                                <label for="booking-name" class="form-label form-label-custom">Full Name</label>
+                                <!-- Input field used to receive data from the user -->
+                                <input type="text" id="booking-name" class="form-control form-control-custom" placeholder="John Doe" required>
+                                <!-- Container element used to group content and apply styling or layout -->
+                                <div class="invalid-feedback-custom">Full name is required.</div>
+                            <!-- Closing tag -->
+                            </div>
+                            <!-- Email -->
+                            <!-- Container element used to group content and apply styling or layout -->
+                            <div class="col-md-6">
+                                <!-- Label used to describe the purpose of an input field for accessibility -->
+                                <label for="booking-email" class="form-label form-label-custom">Email Address</label>
+                                <!-- Input field used to receive data from the user -->
+                                <input type="email" id="booking-email" class="form-control form-control-custom" placeholder="john@example.com" required>
+                                <!-- Container element used to group content and apply styling or layout -->
+                                <div class="invalid-feedback-custom">A valid email address is required.</div>
+                            <!-- Closing tag -->
+                            </div>
+                            <!-- Destination Select -->
+                            <!-- Container element used to group content and apply styling or layout -->
+                            <div class="col-md-6">
+                                <!-- Label used to describe the purpose of an input field for accessibility -->
+                                <label for="booking-destination" class="form-label form-label-custom">Select Destination</label>
+                                <!-- Dropdown element used to allow users to choose from multiple options -->
+                                <select id="booking-destination" class="form-select form-control-custom" required>
+                                    <!-- Individual choice within a select dropdown -->
+                                    <option value="" disabled selected>Choose destination...</option>
+                                    <!-- Individual choice within a select dropdown -->
+                                    <option value="maldives">Maldives Islands ($1200 / person)</option>
+                                    <!-- Individual choice within a select dropdown -->
+                                    <option value="swiss">Swiss Alps Ski Tour ($1500 / person)</option>
+                                    <!-- Individual choice within a select dropdown -->
+                                    <option value="tokyo">Tokyo Neon City Expedition ($1800 / person)</option>
+                                    <!-- Individual choice within a select dropdown -->
+                                    <option value="cairo">Cairo & Pyramids Historical ($900 / person)</option>
+                                    <!-- Individual choice within a select dropdown -->
+                                    <option value="paris">Parisian Romance ($1400 / person)</option>
+                                    <!-- Individual choice within a select dropdown -->
+                                    <option value="sydney">Sydney Harbour Adventure ($1600 / person)</option>
+                                <!-- Closing tag -->
+                                </select>
+                                <!-- Container element used to group content and apply styling or layout -->
+                                <div class="invalid-feedback-custom">Please select a valid destination.</div>
+                            <!-- Closing tag -->
+                            </div>
+                            <!-- Package Type -->
+                            <!-- Container element used to group content and apply styling or layout -->
+                            <div class="col-md-6">
+                                <!-- Label used to describe the purpose of an input field for accessibility -->
+                                <label for="booking-package-type" class="form-label form-label-custom">Package Type</label>
+                                <!-- Dropdown element used to allow users to choose from multiple options -->
+                                <select id="booking-package-type" class="form-select form-control-custom">
+                                    <!-- Individual choice within a select dropdown -->
+                                    <option value="standard">Standard (No Multiplier)</option>
+                                    <!-- Individual choice within a select dropdown -->
+                                    <option value="deluxe">Deluxe (1.3x - Spa & Meals)</option>
+                                    <!-- Individual choice within a select dropdown -->
+                                    <option value="luxury">Luxury (1.7x - 5-Star & Private Guide)</option>
+                                <!-- Closing tag -->
+                                </select>
+                            <!-- Closing tag -->
+                            </div>
+                            <!-- Number of Travelers -->
+                            <!-- Container element used to group content and apply styling or layout -->
+                            <div class="col-md-6">
+                                <!-- Label used to describe the purpose of an input field for accessibility -->
+                                <label for="booking-guests" class="form-label form-label-custom">Number of Guests</label>
+                                <!-- Input field used to receive data from the user -->
+                                <input type="number" id="booking-guests" class="form-control form-control-custom" min="1" max="10" value="1" required>
+                                <!-- Container element used to group content and apply styling or layout -->
+                                <div class="invalid-feedback-custom">Guests must be between 1 and 10.</div>
+                            <!-- Closing tag -->
+                            </div>
+                            <!-- Departure Date -->
+                            <!-- Container element used to group content and apply styling or layout -->
+                            <div class="col-md-6">
+                                <!-- Label used to describe the purpose of an input field for accessibility -->
+                                <label for="booking-date" class="form-label form-label-custom">Departure Date</label>
+                                <!-- Input field used to receive data from the user -->
+                                <input type="date" id="booking-date" class="form-control form-control-custom" required>
+                                <!-- Container element used to group content and apply styling or layout -->
+                                <div class="invalid-feedback-custom">Please select a future departure date.</div>
+                            <!-- Closing tag -->
+                            </div>
+                        <!-- Closing tag -->
+                        </div>
+
+                        <!-- Interactive button used to trigger actions or submit forms -->
+                        <button type="submit" class="btn btn-primary-custom w-100 py-3 mt-4">Confirm Reservation</button>
+                    <!-- Closing tag -->
+                    </form>
+                <!-- Closing tag -->
+                </div>
+            <!-- Closing tag -->
+            </div>
+
+            <!-- Price Estimator Panel -->
+            <!-- Container element used to group content and apply styling or layout -->
+            <div class="col-lg-5">
+                <!-- Container element used to group content and apply styling or layout -->
+                <div class="glass-panel p-5 h-100 d-flex flex-column justify-content-between">
+                    <!-- Container element used to group content and apply styling or layout -->
+                    <div>
+                        <!-- Inline container used to apply styles to a specific piece of text -->
+                        <span class="text-teal small fw-bold text-uppercase d-block mb-2" style="color: #14b8a6; letter-spacing: 1px;">Live Calculation</span>
+                        <!-- Tertiary heading for sub-sections -->
+                        <h3 class="mb-4">Price Estimation</h3>
+                        
+                        <!-- Container element used to group content and apply styling or layout -->
+                        <div class="d-flex justify-content-between mb-3 border-bottom border-secondary pb-3" style="border-color: rgba(255,255,255,0.08) !important;">
+                            <!-- Inline container used to apply styles to a specific piece of text -->
+                            <span class="text-secondary">Base Package Cost</span>
+                            <!-- Inline container used to apply styles to a specific piece of text -->
+                            <span class="text-white fw-bold">$<span id="live-base-price">0</span></span>
+                        <!-- Closing tag -->
+                        </div>
+                        <!-- Container element used to group content and apply styling or layout -->
+                        <div class="d-flex justify-content-between mb-3 border-bottom border-secondary pb-3" style="border-color: rgba(255,255,255,0.08) !important;">
+                            <!-- Inline container used to apply styles to a specific piece of text -->
+                            <span class="text-secondary">Tier Multiplier</span>
+                            <!-- Inline container used to apply styles to a specific piece of text -->
+                            <span class="text-white fw-bold"><span id="live-multiplier">1.0</span>x</span>
+                        <!-- Closing tag -->
+                        </div>
+                        <!-- Container element used to group content and apply styling or layout -->
+                        <div class="d-flex justify-content-between mb-3 border-bottom border-secondary pb-3" style="border-color: rgba(255,255,255,0.08) !important;">
+                            <!-- Inline container used to apply styles to a specific piece of text -->
+                            <span class="text-secondary">Number of Guests</span>
+                            <!-- Inline container used to apply styles to a specific piece of text -->
+                            <span class="text-white fw-bold">&times; <span id="live-guests">1</span></span>
+                        <!-- Closing tag -->
+                        </div>
+                    <!-- Closing tag -->
+                    </div>
+                    
+                    <!-- Container element used to group content and apply styling or layout -->
+                    <div class="mt-4 pt-4 border-top border-secondary" style="border-color: rgba(255,255,255,0.08) !important;">
+                        <!-- Container element used to group content and apply styling or layout -->
+                        <div class="d-flex justify-content-between align-items-center mb-4">
+                            <!-- Inline container used to apply styles to a specific piece of text -->
+                            <span class="text-white h5 mb-0">Total Estimated Cost</span>
+                            <!-- Inline container used to apply styles to a specific piece of text -->
+                            <span class="text-teal h3 mb-0 display-font" style="color: #14b8a6;">$<span id="live-total-price">0</span></span>
+                        <!-- Closing tag -->
+                        </div>
+                        <!-- Container element used to group content and apply styling or layout -->
+                        <div class="p-3 rounded bg-secondary text-secondary small" style="background-color: rgba(255,255,255,0.02) !important; border: 1px solid rgba(255,255,255,0.05);">
+                            <!-- Text content or attribute continuation -->
+                            ⚠️ Final pricing may vary slightly based on flights and actual hotel bookings checked by our concierge.
+                        <!-- Closing tag -->
+                        </div>
+                    <!-- Closing tag -->
+                    </div>
+                <!-- Closing tag -->
+                </div>
+            <!-- Closing tag -->
+            </div>
+
+        <!-- Closing tag -->
+        </div>
+    <!-- Closing tag -->
+    </main>
+
+    <!-- Success Modal -->
+    <!-- Container element used to group content and apply styling or layout -->
+    <div class="modal fade" id="bookingSuccessModal" tabindex="-1" aria-labelledby="bookingSuccessModalLabel" aria-hidden="true">
+        <!-- Container element used to group content and apply styling or layout -->
+        <div class="modal-dialog modal-dialog-centered">
+            <!-- Container element used to group content and apply styling or layout -->
+            <div class="modal-content glass-panel border border-secondary text-center p-4" style="border-color: var(--border-color-hover) !important;">
+                <!-- Container element used to group content and apply styling or layout -->
+                <div class="modal-body">
+                    <!-- Check icon -->
+                    <!-- Container element used to group content and apply styling or layout -->
+                    <div class="service-icon-wrap mb-4" style="background: rgba(20, 184, 166, 0.15); color: #14b8a6; width: 80px; height: 80px; font-size: 2.2rem;">
+                        <!-- Vector graphic element used to display scalable icons -->
+                        <svg xmlns="http://www.w3.org/2000/svg" width="36" height="36" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"/><polyline points="22 4 12 14.01 9 11.01"/></svg>
+                    <!-- Closing tag -->
+                    </div>
+                    <!-- Tertiary heading for sub-sections -->
+                    <h3 class="text-white mb-2">Booking Success!</h3>
+                    <!-- Paragraph element used to display blocks of text -->
+                    <p class="text-secondary small mb-4">Your reservation has been created in localStorage database. Our travel concierge will reach you within 24 hours.</p>
+                    
+                    <!-- Container element used to group content and apply styling or layout -->
+                    <div class="text-start bg-secondary p-3 rounded mb-4 text-secondary small" style="background-color: rgba(255,255,255,0.02) !important; border: 1px solid rgba(255,255,255,0.05);">
+                        <!-- Container element used to group content and apply styling or layout -->
+                        <div class="d-flex justify-content-between mb-2">
+                            <!-- Inline container used to apply styles to a specific piece of text -->
+                            <span>Booking ID:</span>
+                            <!-- Defines a strong element for the page structure -->
+                            <strong class="text-white" id="modal-booking-id">-</strong>
+                        <!-- Closing tag -->
+                        </div>
+                        <!-- Container element used to group content and apply styling or layout -->
+                        <div class="d-flex justify-content-between mb-2">
+                            <!-- Inline container used to apply styles to a specific piece of text -->
+                            <span>Destination:</span>
+                            <!-- Defines a strong element for the page structure -->
+                            <strong class="text-white" id="modal-dest">-</strong>
+                        <!-- Closing tag -->
+                        </div>
+                        <!-- Container element used to group content and apply styling or layout -->
+                        <div class="d-flex justify-content-between mb-2">
+                            <!-- Inline container used to apply styles to a specific piece of text -->
+                            <span>Total Price:</span>
+                            <!-- Defines a strong element for the page structure -->
+                            <strong class="text-teal" style="color: #14b8a6;">$<span id="modal-cost">-</span></strong>
+                        <!-- Closing tag -->
+                        </div>
+                        <!-- Container element used to group content and apply styling or layout -->
+                        <div class="d-flex justify-content-between mb-2">
+                            <!-- Inline container used to apply styles to a specific piece of text -->
+                            <span>Date:</span>
+                            <!-- Defines a strong element for the page structure -->
+                            <strong class="text-white" id="modal-date">-</strong>
+                        <!-- Closing tag -->
+                        </div>
+                        <!-- Container element used to group content and apply styling or layout -->
+                        <div class="d-flex justify-content-between">
+                            <!-- Inline container used to apply styles to a specific piece of text -->
+                            <span>Guests:</span>
+                            <!-- Defines a strong element for the page structure -->
+                            <strong class="text-white" id="modal-guests">-</strong>
+                        <!-- Closing tag -->
+                        </div>
+                    <!-- Closing tag -->
+                    </div>
+                    
+                    <!-- Interactive button used to trigger actions or submit forms -->
+                    <button type="button" class="btn btn-primary-custom w-100" data-bs-dismiss="modal">Close & Back</button>
+                <!-- Closing tag -->
+                </div>
+            <!-- Closing tag -->
+            </div>
+        <!-- Closing tag -->
+        </div>
+    <!-- Closing tag -->
+    </div>
+
+    <!-- Shared Footer -->
+    <!-- Container element used to group content and apply styling or layout -->
+    <div id="footer-placeholder"></div>
+
+    <!-- Bootstrap & Scripts -->
+    <!-- Embeds executable JavaScript code for interactivity -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+    <!-- Embeds executable JavaScript code for interactivity -->
+    <script src="js/auth.js"></script>
+    <!-- Embeds executable JavaScript code for interactivity -->
+    <script src="js/booking.js"></script>
+<!-- Closing tag -->
+</body>
+<!-- Closing tag -->
+</html>
